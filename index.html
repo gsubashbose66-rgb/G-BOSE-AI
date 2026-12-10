@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G BOSE AI Assistant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+    .container {
+      max-width: 500px;
+      margin: 40px auto;
+      padding: 25px;
+      background: #1e293b;
+      border-radius: 15px;
+    }
+    h1 { color: #38bdf8; }
+    input {
+      width: 90%;
+      padding: 13px;
+      border: 0;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+    button {
+      padding: 12px 25px;
+      border: 0;
+      border-radius: 8px;
+      background: #0284c7;
+      color: white;
+      font-size: 16px;
+    }
+    #reply { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>G BOSE AI Assistant</h1>
+    <p>வணக்கம்! நான் உங்கள் AI Assistant.</p>
+    <input id="question" type="text" placeholder="உங்கள் கேள்வியை எழுதுங்கள்">
+    <br>
+    <button onclick="askAI()">Send</button>
+    <p id="reply">உங்கள் கேள்விக்கான பதில் இங்கே வரும்.</p>
+  </div>
+
+  <script>
+    function askAI() {
+      const question = document.getElementById("question").value;
+      const reply = document.getElementById("reply");
+
+      if (!question.trim()) {
+        reply.textContent = "முதலில் ஒரு கேள்வியை எழுதுங்கள்.";
+        return;
+      }
+
+      reply.textContent = "உங்கள் கேள்வி: " + question +
+        " (AI இணைப்பு அடுத்த படியில் சேர்க்கப்படும்.)";
+    }
+  </script>
+</body>
+</html>
